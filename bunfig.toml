@@ -1,0 +1,3 @@
+# Every manifest pins exact versions; make `bun add` do the same instead of writing a ^range.
+[install]
+exact = true

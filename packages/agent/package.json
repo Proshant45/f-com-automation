@@ -1,0 +1,26 @@
+{
+  "name": "@fcom/agent",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./response": "./src/response/index.ts",
+    "./evaluation": "./src/evaluation/index.ts",
+    "./providers": "./src/providers/index.ts",
+    "./catalog": "./src/catalog/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@langchain/core": "1.3.2",
+    "@langchain/langgraph": "1.5.3",
+    "@langchain/langgraph-checkpoint-postgres": "1.1.2",
+    "zod": "4.6.7",
+    "pg": "8.23.1"
+  },
+  "devDependencies": {
+    "@types/pg": "8.23.1"
+  }
+}

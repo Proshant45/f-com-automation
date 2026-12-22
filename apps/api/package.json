@@ -1,0 +1,22 @@
+{
+  "name": "@fcom/api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --env-file=../../.env --watch src/index.ts",
+    "start": "bun --env-file=../../.env src/index.ts",
+    "build": "bun build src/index.ts --target=bun --packages=external --outdir dist",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@fcom/config": "workspace:*",
+    "@fcom/contracts": "workspace:*",
+    "@fcom/db": "workspace:*",
+    "better-auth": "1.7.14",
+    "drizzle-orm": "0.45.4",
+    "fastify": "5.12.7",
+    "zod": "4.6.7",
+    "@fcom/inbox": "workspace:*"
+  }
+}
